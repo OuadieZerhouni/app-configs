@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "minSupportedVersion": "1.0.0",
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.0.3",
   "updateUrlIos": "",
   "announcement": {
     "enabled": false,
@@ -19,7 +19,7 @@
     "cheats": true
   },
   "reviewPrompt": {
-    "enabled": false
+    "enabled": true
   },
   "ads": {
     "enabled": false

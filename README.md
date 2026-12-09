@@ -18,6 +18,7 @@ broken file only means "use the defaults".
 | Hat Khamsa (هات خمسة) | [`hat-khamsa/config.json`](hat-khamsa/config.json) | [privacy](hat-khamsa/PRIVACY.md) · [support](hat-khamsa/SUPPORT.md) |
 | Pocketry | [`pocketry/config.json`](pocketry/config.json) | [privacy](pocketry/PRIVACY.md) · [support](pocketry/SUPPORT.md) |
 | Qindeel (قنديل) | [`qindeel/config.json`](qindeel/config.json) | [privacy](qindeel/PRIVACY.md) · [support](qindeel/SUPPORT.md) |
+| Dustlet | [`dustlet/config.json`](dustlet/config.json) | [privacy](dustlet/PRIVACY.md) · [support](dustlet/SUPPORT.md) |
 
 Raw URL used by the app:
 `https://raw.githubusercontent.com/OuadieZerhouni/app-configs/main/ocarina-pocket/config.json`

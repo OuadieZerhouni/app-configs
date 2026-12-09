@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "minSupportedVersion": "1.0.0",
+  "latestVersion": "1.0.0",
+  "updateUrlIos": "",
+  "announcement": {
+    "enabled": false,
+    "id": "",
+    "title": {
+      "en": ""
+    },
+    "body": {
+      "en": ""
+    },
+    "url": ""
+  },
+  "features": {
+    "sounds": true,
+    "share": true,
+    "explosives": true
+  },
+  "tuning": {
+    "maxUndo": 30
+  },
+  "reviewPrompt": {
+    "enabled": false
+  },
+  "ads": {
+    "enabled": false
+  },
+  "iap": {
+    "enabled": false
+  },
+  "links": {
+    "privacyPolicy": "https://github.com/OuadieZerhouni/app-configs/blob/main/dustlet/PRIVACY.md",
+    "support": "https://github.com/OuadieZerhouni/app-configs/blob/main/dustlet/SUPPORT.md",
+    "appStore": ""
+  }
+}

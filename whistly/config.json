@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "dataBaseUrl": "",
+  "pollSeconds": 60,
+  "hiddenCompetitions": [],
+  "features": {
+    "search": true,
+    "share": true,
+    "matchDetailForm": true
+  },
+  "announcement": {
+    "enabled": false,
+    "id": "",
+    "title": {
+      "en": ""
+    },
+    "body": {
+      "en": ""
+    },
+    "url": ""
+  },
+  "minVersion": "1.0.0",
+  "updateUrlIos": "",
+  "reviewPrompt": {
+    "enabled": false
+  },
+  "ads": {
+    "enabled": false
+  },
+  "iap": {
+    "enabled": false
+  },
+  "links": {
+    "privacy": "https://github.com/OuadieZerhouni/app-configs/blob/main/whistly/PRIVACY.md",
+    "support": "https://github.com/OuadieZerhouni/app-configs/blob/main/whistly/SUPPORT.md",
+    "appStore": ""
+  }
+}

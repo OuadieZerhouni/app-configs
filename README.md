@@ -19,6 +19,7 @@ broken file only means "use the defaults".
 | Pocketry | [`pocketry/config.json`](pocketry/config.json) | [privacy](pocketry/PRIVACY.md) · [support](pocketry/SUPPORT.md) |
 | Qindeel (قنديل) | [`qindeel/config.json`](qindeel/config.json) | [privacy](qindeel/PRIVACY.md) · [support](qindeel/SUPPORT.md) |
 | Dustlet | [`dustlet/config.json`](dustlet/config.json) | [privacy](dustlet/PRIVACY.md) · [support](dustlet/SUPPORT.md) |
+| Whistly | [`whistly/config.json`](whistly/config.json) | [privacy](whistly/PRIVACY.md) · [support](whistly/SUPPORT.md) |
 
 Raw URL used by the app:
 `https://raw.githubusercontent.com/OuadieZerhouni/app-configs/main/ocarina-pocket/config.json`

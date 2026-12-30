@@ -24,7 +24,7 @@
   },
   "reviewPrompt": {
     "enabled": true,
-    "minWins": 3
+    "minWins": 1
   },
   "ads": {
     "enabled": false

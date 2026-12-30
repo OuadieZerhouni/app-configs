@@ -22,7 +22,7 @@
   },
   "reviewPrompt": {
     "enabled": true,
-    "minSessions": 2,
+    "minSessions": 1,
     "minSongsCompleted": 1
   },
   "ads": {

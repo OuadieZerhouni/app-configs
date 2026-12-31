@@ -15,7 +15,7 @@ Blow the sand off a white outline. When you have enough bricks, its label turns 
 Yes. Put your finger on the cart and drag it.
 
 **What is the dark, cracked sand?**
-Old sand, hard as rock. Blow along its edge and it breaks off bit by bit. "Stronger wind" helps a lot.
+Old sand, hard as rock. Dig away the sand under it and it crumbles. You can also blow along its edge: it breaks off bit by bit.
 
 **There is not enough sand left.**
 Keep blowing. When a place runs low, the desert sends more, so every place can be finished.
